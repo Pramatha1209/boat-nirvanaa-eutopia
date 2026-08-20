@@ -1,0 +1,11 @@
+{
+  "name": "boat-smooth-scroll-animation",
+  "version": "1.0.0",
+  "description": "Ultra-smooth scroll animation for boAt headphone sequence",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

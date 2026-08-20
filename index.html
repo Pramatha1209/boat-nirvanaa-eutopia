@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>boAt Nirvanaa Eutopia — Spatial Audio With Head Tracking</title>
+  <meta name="description" content="Experience boAt Nirvanaa Eutopia flagship wireless headphones with 3D Spatial Audio, Head Tracking, 33dB Hybrid ANC, and 46 hours playback." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <!-- Lenis for ultra-smooth momentum scrolling -->
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+</head>
+<body>
+  <!-- Preloader Screen -->
+  <div id="loader" class="loader">
+    <div class="loader-content">
+      <div class="spinner"></div>
+      <div class="loader-bar-bg">
+        <div id="loader-bar" class="loader-bar"></div>
+      </div>
+      <span id="loader-text" class="loader-text">Loading Nirvanaa 0%</span>
+    </div>
+  </div>
+
+  <!-- Background Fixed Canvas for 300-Frame Scroll Animation -->
+  <div class="canvas-wrapper">
+    <canvas id="animation-canvas"></canvas>
+  </div>
+
+  <!-- Foreground Content Layers -->
+  <div class="page-container">
+
+    <!-- Top Navigation -->
+    <header class="header">
+      <div class="nav-container">
+        <a href="#hero" class="logo">boAt Nirvanaa</a>
+        <nav class="nav-links">
+          <a href="#hero" class="nav-link">Overview</a>
+          <a href="#about" class="nav-link">Acoustics</a>
+          <a href="#projects" class="nav-link">Features</a>
+          <a href="#sprint" class="nav-link">Spatial Pipeline</a>
+          <a href="#stats" class="nav-link">Engineering</a>
+          <a href="#services" class="nav-link">Specs</a>
+        </nav>
+        <a href="#services-cta" class="btn-cta">
+          <span>Order Now</span>
+          <div class="btn-arrow-circle">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </div>
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <!-- 1. Hero Section -->
+      <section id="hero" class="section hero-section">
+        <div class="hero-main-row">
+          <div class="hero-left">
+            <span class="hero-subtitle">Spatial Audio With Head Tracking</span>
+            <h1 class="hero-title">Nirvanaa<br/>Eutopia</h1>
+          </div>
+          <div class="hero-right">
+            <h2 class="hero-quote">Immersive sound should<br/>feel boundless.</h2>
+            <p class="hero-desc">Step into pure acoustic transcendence with 3D Head Tracking, 33dB Hybrid ANC, and 46 hours of playtime.</p>
+          </div>
+        </div>
+
+        <!-- 4 Numbered Product Features Bar -->
+        <div class="hero-services-grid">
+          <div class="service-item">
+            <span class="service-num">#01</span>
+            <span class="service-name">Spatial Audio (Head Tracking)</span>
+          </div>
+          <div class="service-item">
+            <span class="service-num">#02</span>
+            <span class="service-name">33dB Hybrid ANC</span>
+          </div>
+          <div class="service-item">
+            <span class="service-num">#03</span>
+            <span class="service-name">46 Hours Playtime</span>
+          </div>
+          <div class="service-item">
+            <span class="service-num">#04</span>
+            <span class="service-name">40mm Dynamic Drivers</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Pioneering Audio Technologies Bar -->
+      <section class="brands-section">
+        <div class="brands-card">
+          <div class="brands-label">
+            Pioneering Audio<br/>Technologies
+          </div>
+          <div class="brands-list">
+            <div class="brand-item">
+              <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <circle cx="12" cy="12" r="9"/>
+              </svg>
+              <span>Spatial 3D</span>
+            </div>
+            <div class="brand-item">
+              <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 3h12l-6 9 6 9H6l6-9-6-9z" fill="currentColor"/>
+              </svg>
+              <span>Hybrid ANC</span>
+            </div>
+            <div class="brand-item">
+              <svg class="brand-icon" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/>
+                <path d="M12 3a9 9 0 0 1 0 18V3z" fill="currentColor"/>
+              </svg>
+              <span>Signature Sound</span>
+            </div>
+            <div class="brand-item">
+              <svg class="brand-icon" viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="6" width="8" height="12" rx="4" fill="currentColor"/>
+                <rect x="13" y="6" width="8" height="12" rx="4" stroke="currentColor" stroke-width="2"/>
+              </svg>
+              <span>ENx™ Quad Mics</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Behind the Acoustics Section -->
+      <section id="about" class="section about-section">
+        <div class="about-grid">
+          <div class="about-left">
+            <span class="eyebrow">Behind the Acoustics</span>
+            <h2 class="about-title">Crafting<br/>Soundscapes That<br/>Transcend Reality</h2>
+          </div>
+          <div class="about-right">
+            <p class="about-lead">
+              Engineered with gyroscopic 3D Head Tracking and custom-tuned 40mm dynamic drivers, Nirvanaa Eutopia adapts the acoustic soundstage in real-time to your physical movement.
+            </p>
+            <div class="about-action-row">
+              <div class="about-subtext">
+                Experience Music The Way<br/>The Artist Intended
+              </div>
+              <a href="#services-cta" class="btn-cta">
+                <span>Order Now</span>
+                <div class="btn-arrow-circle">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Product Hardware Feature Cards -->
+      <section id="projects" class="section projects-section">
+        <div class="cards-grid">
+          <div class="work-card">
+            <div class="work-card-img-wrapper">
+              <img src="assets/work-1.jpg" alt="boAt Nirvanaa Eutopia Machined Earcup & Plush Cushions" class="work-card-img" />
+            </div>
+          </div>
+          <div class="work-card">
+            <div class="work-card-img-wrapper">
+              <img src="assets/work-2.jpg" alt="Spatial Audio 3D Head Tracking Immersion" class="work-card-img" />
+            </div>
+          </div>
+          <div class="work-card">
+            <div class="work-card-img-wrapper">
+              <img src="assets/work-3.jpg" alt="Custom 40mm Graphene Dynamic Driver Acoustic Chamber" class="work-card-img" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Spatial Audio Signal Pipeline Section -->
+      <section id="sprint" class="section sprint-section">
+        <div class="section-tag-pill">
+          <span class="tag-sparkle">✦</span>
+          <span>SPATIAL AUDIO PIPELINE</span>
+        </div>
+
+        <div class="sprint-header-grid">
+          <div class="sprint-header-left">
+            <h2 class="sprint-headline">
+              A real-time <em>sensor fusion</em> pipeline from head motion to 3D acoustic field.
+            </h2>
+          </div>
+          <div class="sprint-header-right">
+            <p class="sprint-desc">
+              Nirvanaa Eutopia's onboard 6-axis motion sensors continuously track head orientation at microsecond latency, recalculating directional audio filters to keep instruments fixed in 3D space around you.
+            </p>
+          </div>
+        </div>
+
+        <!-- Cascading Staircase Steps -->
+        <div class="sprint-staircase">
+          <div class="sprint-step step-1">
+            <span class="step-badge">1</span>
+            <span class="step-title">6-Axis Gyroscope Tracking</span>
+            <span class="step-duration">1ms</span>
+          </div>
+
+          <div class="sprint-step step-2">
+            <span class="step-badge">2</span>
+            <span class="step-title">Spatial Audio DSP Engine</span>
+            <span class="step-duration">3D</span>
+          </div>
+
+          <div class="sprint-step step-3">
+            <span class="step-badge">3</span>
+            <span class="step-title">40mm Graphene Drivers</span>
+            <span class="step-duration">Hi-Res</span>
+          </div>
+
+          <div class="sprint-step step-4">
+            <span class="step-badge">4</span>
+            <span class="step-title">Hybrid Active Noise Cancellation</span>
+            <span class="step-duration">33dB</span>
+          </div>
+
+          <div class="sprint-step step-5">
+            <span class="step-badge">5</span>
+            <span class="step-title">Quad Mic ENx™ Algorithm</span>
+            <span class="step-duration">Clear</span>
+          </div>
+
+          <div class="sprint-step step-6">
+            <span class="step-badge">6</span>
+            <span class="step-title">Continuous Acoustic Playback</span>
+            <span class="step-duration">46h</span>
+          </div>
+        </div>
+
+        <div class="sprint-footer-note">
+          <span class="note-bullet">✦</span>
+          <span>Dual hardware EQ toggles allow instant switching between 3D Spatial Audio surround and boAt Signature Bass punch.</span>
+        </div>
+      </section>
+
+      <!-- 6. Precision Acoustic Telemetry & Stats Section -->
+      <section id="stats" class="section stats-impact-section">
+        <!-- Stage Nav Labels -->
+        <div class="tech-subnav">
+          <span class="subnav-item active">MEASURE</span>
+          <span class="subnav-item">ANALYZE</span>
+          <span class="subnav-item">CALIBRATE</span>
+          <span class="subnav-item subnav-more">MORE</span>
+        </div>
+
+        <div class="stats-main-grid">
+          <!-- Left Column: Big Headline & Battery Highlight -->
+          <div class="stats-left-col">
+            <div class="stats-headline-wrapper">
+              <h2 class="tech-headline">
+                ACOUSTIC TELEMETRY THAT REDEFINES FLAGSHIP AUDIO
+              </h2>
+              <div class="tech-glyph-row">
+                <span class="cyber-glyph">░░░</span>
+                <span class="cyber-glyph">::</span>
+                <span class="cyber-glyph">⬡</span>
+              </div>
+            </div>
+            
+            <p class="stats-desc">
+              Calibrated across the full 20Hz - 20kHz frequency spectrum with ultra-low harmonic distortion (&lt;0.5%) and dual device multi-point connectivity.
+            </p>
+
+            <div class="stats-funding-card">
+              <span class="funding-amount">46 HRS</span>
+              <span class="funding-label">PLAYTIME WITH ASAP™ CHARGE</span>
+            </div>
+          </div>
+
+          <!-- Right Column: Quantitative Audio Stats & Matrix -->
+          <div class="stats-right-col">
+            <div class="stats-dual-row">
+              <div class="stat-card">
+                <div class="stat-value-row">
+                  <span class="stat-large-num">33dB</span>
+                  <span class="cyber-glyph-small">░░</span>
+                </div>
+                <div class="stat-divider-line"></div>
+                <p class="stat-caption">hybrid active noise cancellation depth</p>
+              </div>
+
+              <div class="stat-card">
+                <div class="stat-value-row">
+                  <span class="stat-large-num">40mm</span>
+                  <span class="cyber-glyph-small">░░</span>
+                </div>
+                <div class="stat-divider-line"></div>
+                <p class="stat-caption">precision graphene dynamic drivers</p>
+              </div>
+            </div>
+
+            <!-- Allocation Specification Matrix -->
+            <div class="allocation-matrix">
+              <div class="matrix-row">
+                <span class="matrix-pct">33dB</span>
+                <div class="matrix-info">
+                  <span class="matrix-title">Hybrid Active Noise Cancellation (ANC)</span>
+                </div>
+                <span class="matrix-glyph">░░</span>
+              </div>
+
+              <div class="matrix-row">
+                <span class="matrix-pct">46h</span>
+                <div class="matrix-info">
+                  <span class="matrix-title">Extended Playtime with ASAP™ 10-Min Fast Charge</span>
+                </div>
+                <span class="matrix-glyph">░░</span>
+              </div>
+
+              <div class="matrix-row">
+                <span class="matrix-pct">6-Axis</span>
+                <div class="matrix-info">
+                  <span class="matrix-title">Real-Time Gyroscope 3D Head Tracking Sensor</span>
+                </div>
+                <span class="matrix-glyph">░░</span>
+              </div>
+
+              <div class="matrix-row">
+                <span class="matrix-pct">4 Mics</span>
+                <div class="matrix-info">
+                  <span class="matrix-title">ENx™ Environmental Noise Cancellation for Calls</span>
+                </div>
+                <span class="matrix-glyph">░░</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Flagship Centerpiece: Two-Line Product Title with 3D Acoustic Sculpture -->
+      <section id="optimization" class="section person-showcase-section">
+        <!-- Top Signature Header Bar -->
+        <div class="person-top-bar">
+          <span class="person-sig-name">boAt Nirvanaa Eutopia</span>
+          <div class="person-bar-line"></div>
+          <span class="person-sig-handle">@boAt.nirvanaa</span>
+        </div>
+
+        <!-- Stage Nav Labels -->
+        <div class="tech-subnav centered-subnav">
+          <span class="subnav-item">ACOUSTICS</span>
+          <span class="subnav-item active">HEAD TRACKING</span>
+          <span class="subnav-item">IMMERSION</span>
+          <span class="subnav-item subnav-more">MORE</span>
+        </div>
+
+        <!-- Center 3D Sculpture & Floating Wireframe Soundwaves -->
+        <div class="center-sculpture-container">
+          <svg class="topo-wireframe-svg" viewBox="0 0 1000 600" preserveAspectRatio="none">
+            <path d="M100,300 C300,100 700,500 900,300" stroke="rgba(255,255,255,0.12)" fill="none" stroke-width="1"/>
+            <path d="M150,280 C320,120 680,480 850,280" stroke="rgba(255,255,255,0.08)" fill="none" stroke-width="1"/>
+            <path d="M200,260 C350,140 650,460 800,260" stroke="rgba(255,255,255,0.06)" fill="none" stroke-width="1"/>
+            <ellipse cx="500" cy="300" rx="360" ry="220" stroke="rgba(255,255,255,0.07)" fill="none" stroke-dasharray="4 8"/>
+            <line x1="500" y1="50" x2="500" y2="550" stroke="rgba(255,255,255,0.06)" stroke-dasharray="2 4"/>
+            <line x1="100" y1="300" x2="900" y2="300" stroke="rgba(255,255,255,0.06)" stroke-dasharray="2 4"/>
+          </svg>
+
+          <!-- 3D Liquid Chrome Soundwave Sculpture Image -->
+          <div class="liquid-chrome-wrapper">
+            <img src="assets/liquid-chrome.jpg" alt="3D Fluid Soundwave Sculpture" class="liquid-chrome-img" />
+          </div>
+
+          <!-- Crosshair Badges -->
+          <div class="crosshair-left">
+            <span class="cyber-glyph">░░</span>
+          </div>
+          <div class="crosshair-right">
+            <span class="cyber-glyph">░░</span>
+          </div>
+        </div>
+
+        <!-- Giant Two-Line Product Title -->
+        <div class="person-two-line-title">
+          <h2 class="person-line-1">NIRVANAA EUTOPIA</h2>
+          <h2 class="person-line-2">SPATIAL SOUND</h2>
+        </div>
+      </section>
+
+      <!-- 8. Technical Specifications & Pre-Order Section -->
+      <section id="services" class="section services-section">
+        
+        <!-- Top Row: Specs Title + Hardware & Smart Features Columns -->
+        <div class="services-top-row">
+          <div class="services-heading-col">
+            <h2 class="services-serif-title">Specifications</h2>
+          </div>
+          <div class="services-categories-col">
+            <div class="service-category">
+              <h3 class="category-title">Hardware & Audio</h3>
+              <ul class="category-list">
+                <li>Dual 40mm Dynamic Drivers</li>
+                <li>Bluetooth v5.3 Connectivity</li>
+                <li>Type-C ASAP™ Fast Charging</li>
+                <li>Dual Device Multipoint Pairing</li>
+              </ul>
+            </div>
+            <div class="service-category">
+              <h3 class="category-title">Smart Features</h3>
+              <ul class="category-list">
+                <li>3D Spatial Audio &amp; Head Tracking</li>
+                <li>Hybrid ANC &amp; Ambient Aware</li>
+                <li>Quad Mics with ENx™ Tech</li>
+                <li>65ms BEAST™ Low Latency Mode</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Middle Row: Editorial Quote Statement & Glowing Circular CTA -->
+        <div class="services-cta-row" id="services-cta">
+          <div class="services-statement-col">
+            <h2 class="services-serif-statement">
+              Let the outside world fade<br/>away and step into your personal<br/>sonic sanctuary.
+            </h2>
+          </div>
+          <div class="services-orb-col">
+            <a href="#services-cta" class="glowing-orb-btn" aria-label="Order boAt Nirvanaa Eutopia">
+              <div class="orb-glow"></div>
+              <div class="orb-inner">
+                <span>Order Now</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Bottom Contact & Support Row -->
+        <div class="services-contact-row">
+          <div class="contact-info-item">
+            <span class="contact-label">Customer Support</span>
+            <a href="tel:18001234567" class="contact-val">1800-123-4567</a>
+          </div>
+          <div class="contact-info-item">
+            <span class="contact-label">Official Inquiries</span>
+            <a href="mailto:support@boat-lifestyle.com" class="contact-val">support@boat-lifestyle.com</a>
+          </div>
+          <div class="contact-info-item">
+            <span class="contact-label">Community</span>
+            <div class="contact-socials">
+              <a href="https://linkedin.com/company/boat-lifestyle" target="_blank" rel="noopener" class="social-badge">in</a>
+              <a href="https://facebook.com/boat.nirvana" target="_blank" rel="noopener" class="social-badge">f</a>
+              <a href="https://instagram.com/boat.nirvana" target="_blank" rel="noopener" class="social-badge" aria-label="Instagram">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Footer Bottom Bar -->
+        <div class="services-footer-row">
+          <span class="copyright-text">&copy; 2026 boAt Lifestyle. All rights reserved.</span>
+          <div class="lang-switch">
+            <button type="button" class="lang-btn active">Spatial 3D</button>
+            <span class="lang-dash">—</span>
+            <button type="button" class="lang-btn">Signature</button>
+          </div>
+        </div>
+
+      </section>
+
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
